@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GAMC830115MDFRDR00
+GAMC830115MDFRDR00
